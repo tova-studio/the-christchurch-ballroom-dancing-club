@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-03T02:23:17.875Z",
+  "slug": "ballroomdancing",
+  "name": "The Christchurch Ballroom Dancing Club",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Music & dance schools",
+    "niche": "music & dance schools",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "phone": "+6433559912",
+    "email": "chchballroomdancing@gmail.com",
+    "address": "52 St Albans St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/110422572365788"
+  },
+  "about": {
+    "overview": "We continue to maintain our proud social dancing heritage and the philosophy that anyone can learn to dance. Dancing does not discriminate, anyone of any age can learn to dance, and learn to dance well.",
+    "tagline": "The Christchurch Ballroom Dancing Club",
+    "services": [
+      "improve your technique,",
+      "or enjoy our social dances",
+      "Beginner Course",
+      "Fortnightly Social Dances"
+    ]
+  },
+  "before": {
+    "url": "http://www.ballroomdancing.co.nz",
+    "domain": "ballroomdancing.co.nz",
+    "finalUrl": "https://www.ballroomdancing.co.nz/",
+    "title": "The Christchurch Ballroom Dancing Club",
+    "pages": 7,
+    "score": 32,
+    "assessedAt": "2026-12-02T14:13:24.401Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "5 of 7 images have no alt text (accessibility and SEO)."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/the-christchurch-ballroom-dancing-club/",
+    "repoUrl": "https://github.com/tova-studio/the-christchurch-ballroom-dancing-club",
+    "generator": "claude",
+    "accent": "#71900e",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-03T02:23:17.875Z"
+  }
+}
